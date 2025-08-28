@@ -1,0 +1,1 @@
+2025/08/28 04:19:56 [error] 11#11: *2 open() "/app/frontend/dist/vite.svg" failed (2: No such file or directory), client: 172.20.0.1, server: localhost, request: "GET /vite.svg HTTP/1.1", host: "localhost", referrer: "http://localhost/"

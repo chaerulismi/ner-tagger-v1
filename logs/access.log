@@ -1,0 +1,7 @@
+172.20.0.1 - - [28/Aug/2025:04:19:56 +0000] "GET / HTTP/1.1" 200 466 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:19:56 +0000] "GET /assets/index-BWy_RC8V.js HTTP/1.1" 200 75448 "http://localhost/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:19:56 +0000] "GET /assets/index-DVtY4-b2.css HTTP/1.1" 200 3719 "http://localhost/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:19:56 +0000] "GET /vite.svg HTTP/1.1" 404 466 "http://localhost/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:34:36 +0000] "GET / HTTP/1.1" 200 466 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:34:36 +0000] "GET /assets/index-M-Y73zrB.js HTTP/1.1" 200 75448 "http://localhost/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" "-"
+172.20.0.1 - - [28/Aug/2025:04:42:27 +0000] "GET / HTTP/1.1" 200 466 "-" "curl/8.5.0" "-"
